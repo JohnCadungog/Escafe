@@ -245,15 +245,15 @@ video {
   align-items: center;
   justify-content: center;
   gap: 0;
-  width: min(100%, 64rem);
+  width: min(100%, 58rem);
   max-width: 76rem;
   margin-inline: auto;
-  padding: 7rem 1.5rem 3rem;
+  padding: 7.5rem 1.5rem 3rem;
   text-align: center;
 }
 
 .hero-logo {
-  width: min(88vw, 60rem);
+  width: min(84vw, 52rem);
   max-width: 100%;
   height: auto;
   object-fit: contain;
@@ -284,13 +284,27 @@ video {
 }
 
 .hero-eyebrow--hero {
-  margin: -0.5rem 0 0;
-  font-size: clamp(1.25rem, 2.8vw, 2rem);
-  letter-spacing: 0.32em;
+  margin: -0.7rem 0 0;
+  font-size: clamp(1.15rem, 2.5vw, 1.8rem);
+  letter-spacing: 0.28em;
   line-height: 1;
   color: #f1dfca;
 }
 
+.hero-subtitle {
+  margin: 0.8rem 0 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2.15rem, 4vw, 3.4rem);
+  font-weight: 600;
+  line-height: 1.02;
+  color: var(--color-sand);
+}
+
+.hero-description--hero {
+  max-width: 36rem;
+  margin-top: 0.9rem;
+  font-size: 1rem;
+}
 
 .hero-title {
   max-width: 64rem;
@@ -750,33 +764,34 @@ video {
 
 .sustainability-intro {
   display: grid;
-  gap: 1.5rem;
+  gap: 2rem;
   margin-bottom: 3rem;
 }
 
-.sustainability-kicker-wrap {
-  display: flex;
-  align-items: flex-start;
+.sustainability-intro__aside {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.sustainability-intro__main {
+  display: grid;
+  align-content: start;
 }
 
 .sustainability-kicker {
   margin: 0;
 }
 
-.sustainability-intro__content {
-  display: grid;
-  gap: 1.25rem;
-  max-width: 56rem;
-}
-
 .sustainability-title {
-  max-width: 16ch;
+  max-width: 13ch;
 }
 
 .sustainability-description {
-  max-width: 42rem;
+  max-width: 20rem;
   margin: 0;
-  font-size: 1.02rem;
+  font-size: 0.98rem;
+  line-height: 1.85;
 }
 
 .sustainability-grid {
@@ -788,12 +803,12 @@ video {
   position: relative;
   overflow: hidden;
   min-height: 100%;
-  padding: 1.5rem;
+  padding: 1.75rem;
   border: 1px solid rgba(232, 221, 208, 0.11);
   border-radius: 2rem;
   background:
-    radial-gradient(circle at top right, rgba(179, 138, 100, 0.14), transparent 32%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.03));
+    radial-gradient(circle at top right, rgba(179, 138, 100, 0.18), transparent 30%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
   box-shadow: var(--shadow-glow);
 }
 
@@ -859,11 +874,11 @@ video {
 
   .hero-copy {
     gap: 0;
-    padding-top: 8rem;
+    padding-top: 8.25rem;
   }
 
   .hero-logo {
-    width: min(80vw, 76rem);
+    width: min(78vw, 52rem);
   }
 
 
@@ -907,9 +922,8 @@ video {
   }
 
   .sustainability-intro {
-    grid-template-columns: minmax(10rem, 0.32fr) minmax(0, 1fr);
+    grid-template-columns: minmax(15rem, 0.42fr) minmax(0, 1fr);
     align-items: start;
-    gap: 2rem;
   }
 
   .sustainability-grid {
@@ -963,9 +977,30 @@ video {
   }
 
   .hero-eyebrow--hero {
-    font-size: 1.05rem;
-    letter-spacing: 0.2em;
-    margin-top: -0.3rem;
+    font-size: 1rem;
+    letter-spacing: 0.18em;
+    margin-top: -0.22rem;
+  }
+
+  .hero-subtitle {
+    margin-top: 0.75rem;
+    font-size: 1.65rem;
+  }
+
+  .hero-description--hero {
+    max-width: 22rem;
+    margin-top: 0.8rem;
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .sustainability-intro {
+    gap: 1rem;
+  }
+
+  .sustainability-description {
+    max-width: 100%;
+    font-size: 0.95rem;
   }
 
 

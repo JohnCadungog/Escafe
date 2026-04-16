@@ -21,6 +21,10 @@ function HeroSection() {
       <div className="hero-copy js-hero-copy">
         <img className="hero-logo" src={heroLogo} alt="Escafe logo" />
         <p className="hero-eyebrow hero-eyebrow--hero">Escape Through Coffee</p>
+        <h1 className="hero-subtitle">Slow mornings. Refined coffee.</h1>
+        <p className="hero-description hero-description--hero">
+          A cinematic coffee house shaped by shadow, steam, and stillness. Escafe turns every cup into a calm, tactile ritual.
+        </p>
       </div>
 
       <div className="hero-scroll-indicator" aria-hidden="true">

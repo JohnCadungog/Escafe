@@ -5,18 +5,18 @@ function SustainabilitySection() {
     <section id="sustainability" className="section">
       <div className="container">
         <div className="sustainability-intro" data-reveal="up">
-          <div className="sustainability-kicker-wrap">
+          <div className="sustainability-intro__aside">
             <p className="section-eyebrow sustainability-kicker">Grounded Responsibility</p>
-          </div>
-
-          <div className="sustainability-intro__content">
-            <h2 className="section-title sustainability-title">
-              Sustainability, handled with the same care as the coffee.
-            </h2>
             <p className="section-description sustainability-description">
               A slower cafe should leave a lighter footprint. Escafe approaches sourcing,
               service, and material choices with quiet discipline rather than marketing noise.
             </p>
+          </div>
+
+          <div className="sustainability-intro__main">
+            <h2 className="section-title sustainability-title">
+              Sustainability, handled with the same care as the coffee.
+            </h2>
           </div>
         </div>
 
