@@ -1,20 +1,23 @@
+import { footerLinks } from "../../data/siteContent";
+import heroLogo from "../../assets/escafel-logo.png";
+
 function Footer() {
   return (
     <footer id="footer" className="site-footer">
       <div className="footer-inner">
-        <a href="#" className="brand-mark brand-mark--footer">
-          Escafe
+        <a href="#top" className="brand-mark brand-mark--footer" aria-label="Escafe home">
+          <img className="brand-mark__logo brand-mark__logo--footer" src={heroLogo} alt="Escafe" />
         </a>
 
         <div className="footer-links">
-          {["Privacy Policy", "Terms of Service", "Sustainability", "Careers"].map((item) => (
-            <a key={item} href="#" className="footer-link">
-              {item}
+          {footerLinks.map((item) => (
+            <a key={item.label} href={item.href} className="footer-link">
+              {item.label}
             </a>
           ))}
         </div>
 
-        <p className="footer-copy">(C) 2026 Escafe. All rights reserved.</p>
+        <p className="footer-copy">© 2026 Escafe. Slow coffee, thoughtfully made.</p>
       </div>
     </footer>
   );

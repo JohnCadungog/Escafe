@@ -1,11 +1,12 @@
-import { navigation } from "../../data/siteContent";
+import { navActions, navigation } from "../../data/siteContent";
+import heroLogo from "../../assets/escafel-logo.png";
 
 function Navbar() {
   return (
     <header className="site-header js-nav">
       <nav className="site-nav">
-        <a href="#" className="brand-mark">
-          Escafe
+        <a href="#top" className="brand-mark" aria-label="Escafe home">
+          <img className="brand-mark__logo" src={heroLogo} alt="Escafe" />
         </a>
 
         <div className="nav-links">
@@ -17,10 +18,10 @@ function Navbar() {
         </div>
 
         <div className="nav-actions">
-          {["shopping_bag", "person"].map((icon) => (
-            <button key={icon} type="button" className="icon-button" aria-label={icon}>
-              <span className="material-symbols-outlined">{icon}</span>
-            </button>
+          {navActions.map((action) => (
+            <a key={action.label} href={action.href} className="icon-button" aria-label={action.label}>
+              <span className="material-symbols-outlined">{action.icon}</span>
+            </a>
           ))}
         </div>
       </nav>

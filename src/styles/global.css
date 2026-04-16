@@ -127,11 +127,14 @@ video {
 }
 
 .brand-mark {
-  font-family: "Cormorant Garamond", serif;
-  font-size: 1.65rem;
-  font-weight: 600;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+}
+
+.brand-mark__logo {
+  width: clamp(7.5rem, 10vw, 10.5rem);
+  height: auto;
+  object-fit: contain;
 }
 
 .nav-links {
@@ -241,7 +244,7 @@ video {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1.5rem;
+  gap: 0.15rem;
   width: min(100%, 64rem);
   max-width: 76rem;
   margin-inline: auto;
@@ -283,7 +286,7 @@ video {
 .hero-eyebrow--hero {
   margin: 0;
   font-size: clamp(1.25rem, 2.8vw, 2rem);
-  letter-spacing: 0.35em;
+  letter-spacing: 0.32em;
   color: #f1dfca;
 }
 
@@ -324,7 +327,7 @@ video {
   border-radius: 999px;
   font-size: 0.7rem;
   font-weight: 800;
-  letter-spacing: 0.35em;
+  letter-spacing: 0.32em;
   text-transform: uppercase;
 }
 
@@ -402,7 +405,7 @@ video {
   gap: 1rem;
   font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.35em;
+  letter-spacing: 0.32em;
   text-transform: uppercase;
 }
 
@@ -704,7 +707,7 @@ video {
   background: var(--color-panel);
   font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.35em;
+  letter-spacing: 0.32em;
   text-transform: uppercase;
   backdrop-filter: blur(12px);
 }
@@ -740,6 +743,44 @@ video {
   color: rgba(231, 222, 208, 0.45);
 }
 
+.brand-mark__logo--footer {
+  width: clamp(7rem, 9vw, 9rem);
+}
+
+.sustainability-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.sustainability-card {
+  padding: 2rem;
+  border: 1px solid var(--color-line);
+  border-radius: 2rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.03));
+  box-shadow: var(--shadow-glow);
+}
+
+.sustainability-card__index {
+  margin: 0 0 1rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.36em;
+  text-transform: uppercase;
+  color: var(--color-ember);
+}
+
+.sustainability-card__title {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.sustainability-card__text {
+  margin: 1rem 0 0;
+  color: rgba(231, 222, 208, 0.78);
+  line-height: 1.85;
+}
 @media (min-width: 768px) {
   .nav-links,
   .hero-scroll-indicator {
@@ -747,7 +788,7 @@ video {
   }
 
   .hero-copy {
-    gap: 1.75rem;
+    gap: 0.2rem;
     padding-top: 8rem;
   }
 
@@ -827,12 +868,12 @@ video {
     padding: 0.9rem 1rem;
   }
 
-  .brand-mark {
-    font-size: 1.35rem;
+  .brand-mark__logo {
+    width: 7rem;
   }
 
   .hero-copy {
-    gap: 1rem;
+    gap: 0.08rem;
     padding-top: 6.5rem;
   }
 
@@ -843,7 +884,7 @@ video {
 
   .hero-eyebrow--hero {
     font-size: 1.05rem;
-    letter-spacing: 0.24em;
+    letter-spacing: 0.2em;
   }
 
 

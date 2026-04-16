@@ -5,6 +5,7 @@ import HeroSection from "./components/sections/HeroSection";
 import PhilosophySection from "./components/sections/PhilosophySection";
 import BrewsSection from "./components/sections/BrewsSection";
 import GallerySection from "./components/sections/GallerySection";
+import SustainabilitySection from "./components/sections/SustainabilitySection";
 import TestimonialSection from "./components/sections/TestimonialSection";
 import LocationSection from "./components/sections/LocationSection";
 import useGsapAnimations from "./hooks/useGsapAnimations";
@@ -22,6 +23,7 @@ function App() {
         <PhilosophySection />
         <BrewsSection />
         <GallerySection />
+        <SustainabilitySection />
         <TestimonialSection />
         <LocationSection />
       </main>

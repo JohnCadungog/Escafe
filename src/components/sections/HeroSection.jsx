@@ -3,7 +3,7 @@ import heroLogo from "../../assets/escafel-logo.png";
 
 function HeroSection() {
   return (
-    <section className="hero-section">
+    <section id="top" className="hero-section">
       <video
         className="hero-video"
         autoPlay

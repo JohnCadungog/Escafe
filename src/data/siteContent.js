@@ -1,8 +1,13 @@
 export const navigation = [
-  { label: "Our Beans", href: "#brews" },
-  { label: "Brew Guides", href: "#philosophy" },
-  { label: "Locations", href: "#location" },
-  { label: "Subscription", href: "#footer" },
+  { label: "Craft", href: "#philosophy" },
+  { label: "Menu", href: "#brews" },
+  { label: "Sustainability", href: "#sustainability" },
+  { label: "Visit", href: "#location" },
+];
+
+export const navActions = [
+  { icon: "restaurant", href: "#brews", label: "View menu" },
+  { icon: "location_on", href: "#location", label: "Find location" },
 ];
 
 export const brews = [
@@ -80,6 +85,31 @@ export const locationDetails = [
     label: "Connect",
     value: ["hello@escafe.atelier", "+1 (212) 555-0198"],
   },
+];
+
+export const sustainabilityPillars = [
+  {
+    title: "Thoughtful Sourcing",
+    description:
+      "We work with traceable roasters and seasonal producers who value quality, fair relationships, and long-term stewardship.",
+  },
+  {
+    title: "Low-Waste Service",
+    description:
+      "Ceramic-first service, recyclable takeaway materials, and measured prep routines help us keep daily waste intentionally light.",
+  },
+  {
+    title: "Built To Last",
+    description:
+      "Durable wood, stone, and repairable tools shape a cafe that ages with character instead of chasing disposable trends.",
+  },
+];
+
+export const footerLinks = [
+  { label: "Craft", href: "#philosophy" },
+  { label: "Menu", href: "#brews" },
+  { label: "Sustainability", href: "#sustainability" },
+  { label: "Visit Escafe", href: "#location" },
 ];
 
 export const heroVideo =
